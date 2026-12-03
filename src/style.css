@@ -31,11 +31,14 @@
   @keyframes float { 0%,100% { translate: 0 0 } 50% { translate: 0 -16px } }
   @keyframes drift { 0%,100% { translate: 0 0 } 50% { translate: 40px -30px } }
 
+  --animate-ring: ring .6s ease-out;
+  @keyframes ring { from { transform: scale(.6); opacity: .9 } to { transform: scale(1.9); opacity: 0 } }
+
 }
 
 @layer base {
   html { scroll-behavior: smooth; }
-  body { @apply bg-bg font-sans text-fg antialiased; }
+  body { @apply bg-bg font-sans text-fg antialiased transition-colors duration-500; }
 }
 
 /* Reusable Glass Effect: class="glass" */
@@ -44,4 +47,11 @@
   backdrop-filter: blur(18px);
   border: 1px solid rgb(187 239 31 / .28);
   box-shadow: 0 24px 60px rgb(0 0 0 / .45), inset 0 1px 0 rgb(255 255 255 / .3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
 }

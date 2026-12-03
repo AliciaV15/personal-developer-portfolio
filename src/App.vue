@@ -1,12 +1,10 @@
 <script setup>
-import { useDark, useToggle } from '@vueuse/core'
 import LanguageSwitch from '@/components/ui/LanguageSwitch.vue'
+import ThemeToggle from '@/components/ui/ThemeToggle.vue'
 import { useLocale } from '@/composables/useLocale'
 import { profile } from '@/data/profile'
 import { featuredProjects, otherProjects } from '@/data/projects'
 
-const isDark = useDark({ selector: 'html', valueDark: 'dark', valueLight: '', initialValue: 'dark' })
-const toggle = useToggle(isDark)
 const { t, l } = useLocale()
 </script>
 
@@ -15,9 +13,7 @@ const { t, l } = useLocale()
     <div class="glass w-full max-w-xl rounded-3xl p-10">
       <div class="flex items-center justify-between">
         <LanguageSwitch />
-        <button class="rounded-full bg-lime px-5 py-2 font-bold text-ink" @click="toggle()">
-          {{ t('theme.toggle') }}
-        </button>
+        <ThemeToggle />
       </div>
 
       <h1 class="font-display mt-8 text-3xl text-lime">{{ profile.name }}</h1>
