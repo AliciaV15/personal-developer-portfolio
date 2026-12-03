@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/unbounded";
+
+/* Dark mode activates when the .dark class is applied to the <html> element */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme Colors */
+:root { --bg: #EFF8FF; --fg: #0D0303; }
+.dark { --bg: #0D0303; --fg: #EFF8FF; }
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+}
+
+@theme {
+  /* Color Palette */
+  --color-ice: #EFF8FF;
+  --color-lime: #BBEF1F;
+  --color-ink: #0D0303;
+  --color-neon: #FF0055;
+
+  /* Fonts */
+  --font-sans: "Space Grotesk Variable", system-ui, sans-serif;
+  --font-display: "Unbounded Variable", system-ui, sans-serif;
+
+  /* Reusable Animations */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-drift: drift 14s ease-in-out infinite;
+  @keyframes float { 0%,100% { translate: 0 0 } 50% { translate: 0 -16px } }
+  @keyframes drift { 0%,100% { translate: 0 0 } 50% { translate: 40px -30px } }
+
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-fg antialiased; }
+}
+
+/* Reusable Glass Effect: class="glass" */
+@utility glass {
+  background: linear-gradient(135deg, rgb(187 239 31 / .14), rgb(239 248 255 / .03));
+  backdrop-filter: blur(18px);
+  border: 1px solid rgb(187 239 31 / .28);
+  box-shadow: 0 24px 60px rgb(0 0 0 / .45), inset 0 1px 0 rgb(255 255 255 / .3);
+}
