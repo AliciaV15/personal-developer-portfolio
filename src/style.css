@@ -6,12 +6,13 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Theme Colors */
-:root { --bg: #EFF8FF; --fg: #0D0303; --grid: rgb(13 3 3 / .07); }
-.dark { --bg: #0D0303; --fg: #EFF8FF; --grid: rgb(187 239 31 / .08); }
+:root { --bg: #EFF8FF; --fg: #0D0303; --grid: rgb(13 3 3 / .07); --accent-text: #4D6B00; }
+.dark { --bg: #0D0303; --fg: #EFF8FF; --grid: rgb(187 239 31 / .08); --accent-text: #BBEF1F; }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-fg: var(--fg);
+  --color-accent: var(--accent-text);
 }
 
 @theme {
@@ -34,6 +35,9 @@
   --animate-ring: ring .6s ease-out;
   @keyframes ring { from { transform: scale(.6); opacity: .9 } to { transform: scale(1.9); opacity: 0 } }
 
+  --animate-shimmer: shimmer 5s linear infinite;
+  @keyframes shimmer { to { background-position: 200% center } }
+
 }
 
 @layer base {
@@ -47,6 +51,38 @@
   backdrop-filter: blur(18px);
   border: 1px solid rgb(187 239 31 / .28);
   box-shadow: 0 24px 60px rgb(0 0 0 / .45), inset 0 1px 0 rgb(255 255 255 / .3);
+}
+
+@utility text-shimmer {
+  background-image: linear-gradient(90deg, var(--accent-text), var(--fg), var(--accent-text));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Outline text; fills on hover */
+@utility text-outline {
+  -webkit-text-stroke: 2px var(--accent-text);
+  color: transparent;
+  transition: color 0.4s;
+  &:hover { color: var(--accent-text); }
+}
+
+/* Little chip become lime on hover */
+@utility chip {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  border: 1px solid color-mix(in srgb, var(--fg) 18%, transparent);
+  background: color-mix(in srgb, var(--fg) 8%, transparent);
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+  &:hover {
+    background: #BBEF1F;
+    color: #0D0303;
+    transform: translateY(-3px) scale(1.07);
+  }
 }
 
 @utility bg-grid {

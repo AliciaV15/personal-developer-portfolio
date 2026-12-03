@@ -1,11 +1,11 @@
 <script setup>
 import AuroraBackground from '@/components/background/AuroraBackground.vue'
 import TheNavbar from '@/components/layout/TheNavbar.vue'
+import HeroSection from '@/components/sections/HeroSection.vue'
 import { useLocale } from '@/composables/useLocale'
-import { profile } from '@/data/profile'
 import { navIds } from '@/data/nav'
 
-const { t, l } = useLocale()
+const { t } = useLocale()
 </script>
 
 <template>
@@ -13,13 +13,9 @@ const { t, l } = useLocale()
   <TheNavbar />
 
   <main>
-    <section id="home" class="grid min-h-screen place-items-center px-6 pt-28">
-      <div class="glass rounded-3xl p-10 text-center">
-        <h1 class="font-display text-4xl text-fg">{{ profile.name }}</h1>
-        <p class="mt-3">{{ l(profile.role) }}</p>
-      </div>
-    </section>
+    <HeroSection />
 
+    <!-- Secciones de prueba: las iremos reemplazando por las reales -->
     <section
       v-for="id in navIds"
       :id="id"
