@@ -6,8 +6,8 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Theme Colors */
-:root { --bg: #EFF8FF; --fg: #0D0303; }
-.dark { --bg: #0D0303; --fg: #EFF8FF; }
+:root { --bg: #EFF8FF; --fg: #0D0303; --grid: rgb(13 3 3 / .07); }
+.dark { --bg: #0D0303; --fg: #EFF8FF; --grid: rgb(187 239 31 / .08); }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -37,7 +37,7 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; scrollbar-gutter: stable; }
   body { @apply bg-bg font-sans text-fg antialiased transition-colors duration-500; }
 }
 
@@ -47,6 +47,13 @@
   backdrop-filter: blur(18px);
   border: 1px solid rgb(187 239 31 / .28);
   box-shadow: 0 24px 60px rgb(0 0 0 / .45), inset 0 1px 0 rgb(255 255 255 / .3);
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
 @media (prefers-reduced-motion: reduce) {

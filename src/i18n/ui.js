@@ -8,7 +8,9 @@ export const ui = {
       languages: 'Languages',
       contact: 'Contact',
       hire: 'Hire me',
-      menu: 'Open menu',
+      menu: 'Open menu',  
+      closeMenu: 'Close menu',
+     
     },
     theme: { toggle: 'Toggle theme' },
     lang: { label: 'Language' },
@@ -74,6 +76,7 @@ export const ui = {
       contact: 'Contacto',
       hire: 'Contrátame',
       menu: 'Abrir menú',
+      closeMenu: 'Cerrar menú',
     },
     theme: { toggle: 'Cambiar tema' },
     lang: { label: 'Idioma' },
