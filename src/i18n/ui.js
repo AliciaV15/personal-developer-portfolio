@@ -33,6 +33,8 @@ export const ui = {
       title: { pre: 'From database to ', hl: 'interface', post: ', and the AI in between.' },
       text: 'Systems Engineer graduated with Academic Excellence. I ship complete products: REST APIs, web and mobile apps, and AI features such as RAG systems and agents.',
       chips: ['C2 English', 'B.Sc. 2025', 'Remote · Singapore'],
+      experience: 'Experience',
+
 
     },
     stack: {
@@ -99,6 +101,7 @@ export const ui = {
       title: { pre: 'De la base de datos a la ', hl: 'interfaz', post: ', con IA en el medio.' },
       text: 'Ingeniera de Sistemas graduada con Excelencia Académica. Entrego productos completos: APIs REST, aplicaciones web y móviles, y funciones de IA como sistemas RAG y agentes.',
       chips: ['Inglés C2', 'Ing. de Sistemas 2025', 'Remoto · Singapur'],
+      experience: 'Experiencia',
     },
 
     stack: {
