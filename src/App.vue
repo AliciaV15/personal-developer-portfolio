@@ -9,11 +9,12 @@ import AboutSection from '@/components/sections/AboutSection.vue'
 import StackSection from '@/components/sections/StackSection.vue'
 import { useLocale } from '@/composables/useLocale'
 import { navIds } from '@/data/nav'
+import ProjectsSection from '@/components/sections/ProjectsSection.vue'
 
 const { t, locale } = useLocale()
 
-// Secciones que aún no tienen componente real
-const pending = navIds.filter((id) => !['about', 'stack'].includes(id))
+
+const pending = navIds.filter((id) => !['about', 'stack', 'projects'].includes(id))
 
 watch(locale, () => nextTick(() => ScrollTrigger.refresh()))
 </script>
@@ -27,6 +28,7 @@ watch(locale, () => nextTick(() => ScrollTrigger.refresh()))
     <TechStripes />
     <AboutSection />
     <StackSection />
+    <ProjectsSection />
 
     <!-- Secciones de prueba: las iremos reemplazando por las reales -->
     <section

@@ -42,6 +42,7 @@ export const ui = {
       title: { pre: 'Three layers, ', hl: 'one developer', post: '.' },
     },
     projects: {
+      filter: 'Filter projects',
       label: '03 — Projects',
       title: { pre: 'Selected ', hl: 'work' },
       filters: { all: 'All', fullstack: 'Full-Stack', ai: 'AI' },
@@ -109,6 +110,7 @@ export const ui = {
       title: { pre: 'Tres capas, ', hl: 'una desarrolladora', post: '.' },
     },
     projects: {
+      filter: 'Filtrar proyectos',
       label: '03 — Proyectos',
       title: { pre: 'Trabajo ', hl: 'seleccionado' },
       filters: { all: 'Todos', fullstack: 'Full-Stack', ai: 'IA' },

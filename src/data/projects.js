@@ -211,7 +211,7 @@ export const projects = [
       es: 'Redes neuronales convolucionales (U-Net) en TensorFlow/Keras para segmentar tumores cerebrales, evaluadas con Dice Score y ajustadas con regularización para evitar el sobreajuste.',
     },
     highlights: [],
-    stack: ['Python', 'TensorFlow', 'Keras', 'U-Net'],
+    stack: ['Python', 'TensorFlow', 'Keras', 'U-Net', 'Machine Learning'],
   },
   {
     id: 'zephyr-chatbot',
