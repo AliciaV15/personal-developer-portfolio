@@ -13,6 +13,7 @@ import LanguagesSection from '@/components/sections/LanguagesSection.vue'
 import ContactSection from '@/components/sections/ContactSection.vue'
 import { useLocale } from '@/composables/useLocale'
 import { useDocumentMeta } from '@/composables/useDocumentMeta'
+import CursorGlow from '@/components/ui/CursorGlow.vue'
 
 useDocumentMeta()
 
@@ -24,6 +25,7 @@ watch(locale, () => nextTick(() => ScrollTrigger.refresh()))
 <template>
   <AuroraBackground />
   <TheNavbar />
+  <CursorGlow />
 
   <main class="overflow-x-clip">
     <HeroSection />
@@ -33,6 +35,7 @@ watch(locale, () => nextTick(() => ScrollTrigger.refresh()))
     <ProjectsSection />
     <LanguagesSection />
     <ContactSection />
+
   </main>
 
   <TheFooter />

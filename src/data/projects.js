@@ -180,7 +180,7 @@ export const projects = [
     id: 'document-search',
     category: 'ai',
     featured: false,
-    repoUrl: null, // TODO: agregar URL del repo
+    repoUrl: 'https://github.com/AliciaV15/pdf-search-elasticsearch',
     demoUrl: null,
     title: { en: 'Document Analysis & Search', es: 'Análisis y búsqueda de documentos' },
     summary: {
@@ -199,7 +199,7 @@ export const projects = [
     id: 'unet-brain-mri',
     category: 'ai',
     featured: false,
-    repoUrl: null, // TODO: agregar URL del repo
+    repoUrl: 'https://github.com/AliciaV15/brain-tumor-mri-segmentation',    
     demoUrl: null,
     title: { en: 'Brain Tumor MRI Segmentation', es: 'Segmentación de tumores cerebrales en MRI' },
     summary: {
@@ -217,7 +217,7 @@ export const projects = [
     id: 'zephyr-chatbot',
     category: 'ai',
     featured: false,
-    repoUrl: null, // TODO: agregar URL del repo
+    repoUrl: 'https://github.com/AliciaV15/Zephyr-7B-Beta_FineTuning',    
     demoUrl: null,
     title: { en: 'Academic Assistance Chatbot', es: 'Chatbot de asistencia académica' },
     summary: {
@@ -236,7 +236,8 @@ export const projects = [
     id: 'tourism-kiosks',
     category: 'fullstack',
     featured: false,
-    repoUrl: null, // TODO: agregar URL del repo
+    private: true,
+    repoUrl: null, 
     demoUrl: null,
     title: { en: 'Tourism Information Kiosks', es: 'Kioscos de información turística' },
     summary: {
