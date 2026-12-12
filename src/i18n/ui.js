@@ -73,6 +73,12 @@ export const ui = {
       built: 'Built with Vue + Tailwind',
       top: 'Back to top', 
     },
+    meta: {
+      title: 'Alicia Virreira · Full-Stack Developer & AI',
+      description:
+        'Portfolio of Alicia Virreira, a Computer Systems Engineer building full-stack web and mobile apps with React, Next.js, Django and FastAPI, plus AI agents and RAG systems.',
+},
+
   },
 
 
@@ -147,5 +153,10 @@ export const ui = {
       built: 'Hecho con Vue + Tailwind',
       top: 'Volver arriba',
     },
+    meta: {
+      title: 'Alicia Virreira · Full-Stack Developer e IA',
+      description:
+        'Portafolio de Alicia Virreira, Ingeniera de Sistemas que crea aplicaciones web y móviles full-stack con React, Next.js, Django y FastAPI, además de agentes de IA y sistemas RAG.',
+},
   },
 }

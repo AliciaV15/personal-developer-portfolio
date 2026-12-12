@@ -6,8 +6,8 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Theme Colors */
-:root { --bg: #EFF8FF; --fg: #0D0303; --grid: rgb(13 3 3 / .07); --accent-text: #4D6B00; }
-.dark { --bg: #0D0303; --fg: #EFF8FF; --grid: rgb(187 239 31 / .08); --accent-text: #BBEF1F; }
+:root { --bg: #EFF8FF; --fg: #0D0303; --grid: rgb(13 3 3 / .07); --accent-text: #4D6B00; color-scheme: light; }
+.dark { --bg: #0D0303; --fg: #EFF8FF; --grid: rgb(187 239 31 / .08); --accent-text: #BBEF1F; color-scheme: dark; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -44,8 +44,13 @@
 }
 
 @layer base {
-  html { scroll-behavior: smooth; scroll-padding-top: 6rem; scrollbar-gutter: stable; }
-  body { @apply bg-bg font-sans text-fg antialiased transition-colors duration-500; }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    scrollbar-gutter: stable;
+    overflow-x: clip;
+  }
+  body { @apply bg-bg font-sans text-fg antialiased transition-colors duration-500 overflow-x-clip; }
 }
 
 /* Reusable Glass Effect: class="glass" */

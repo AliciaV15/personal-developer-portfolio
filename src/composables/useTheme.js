@@ -1,13 +1,14 @@
-import { useDark, useToggle } from '@vueuse/core'
+import { ref, watch } from 'vue'
 
-// Se crea una sola vez, así el navbar y el menú móvil comparten el mismo estado
-const isDark = useDark({
-  selector: 'html',
-  valueDark: 'dark',
-  valueLight: '',
-  initialValue: 'dark',
+// Siempre empieza en oscuro: no lee la preferencia del sistema ni valores guardados.
+// El visitante puede cambiar a claro con el botón, pero al recargar vuelve a oscuro.
+const isDark = ref(true)
+
+watch(isDark, (value) => document.documentElement.classList.toggle('dark', value), {
+  immediate: true,
 })
-const toggle = useToggle(isDark)
+
+const toggle = () => (isDark.value = !isDark.value)
 
 export function useTheme() {
   return { isDark, toggle }

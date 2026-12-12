@@ -12,6 +12,9 @@ import ProjectsSection from '@/components/sections/ProjectsSection.vue'
 import LanguagesSection from '@/components/sections/LanguagesSection.vue'
 import ContactSection from '@/components/sections/ContactSection.vue'
 import { useLocale } from '@/composables/useLocale'
+import { useDocumentMeta } from '@/composables/useDocumentMeta'
+
+useDocumentMeta()
 
 const { locale } = useLocale()
 
@@ -22,7 +25,7 @@ watch(locale, () => nextTick(() => ScrollTrigger.refresh()))
   <AuroraBackground />
   <TheNavbar />
 
-  <main>
+  <main class="overflow-x-clip">
     <HeroSection />
     <TechStripes />
     <AboutSection />
