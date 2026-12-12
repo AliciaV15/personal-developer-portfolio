@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://alicia-virreira-portfolio.vercel.app/sitemap.xml
