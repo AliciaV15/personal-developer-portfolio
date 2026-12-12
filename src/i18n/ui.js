@@ -65,8 +65,14 @@ export const ui = {
     contact: {
       label: '05 — Contact',
       title: { line1: "Let's build", hl: 'something.' },
+      text: "Have a project, a team or an idea in mind? I'd love to hear about it.",
+      copy: 'Copy email',
+      copied: 'Copied!',
     },
-    footer: { built: 'Built with Vue + Tailwind' },
+    footer: { 
+      built: 'Built with Vue + Tailwind',
+      top: 'Back to top', 
+    },
   },
 
 
@@ -133,7 +139,13 @@ export const ui = {
     contact: {
       label: '05 — Contacto',
       title: { line1: 'Construyamos', hl: 'algo juntos.' },
+      text: '¿Tienes un proyecto, un equipo o una idea en mente? Me encantaría escucharte.',
+      copy: 'Copiar correo',
+      copied: '¡Copiado!',
     },
-    footer: { built: 'Hecho con Vue + Tailwind' },
+    footer: { 
+      built: 'Hecho con Vue + Tailwind',
+      top: 'Volver arriba',
+    },
   },
 }

@@ -15,7 +15,6 @@ const numberColor = { frontend: 'text-accent', backend: 'text-fg', ai: 'text-neo
         {{ t('stack.title.pre') }}<span class="text-outline">{{ t('stack.title.hl') }}</span>{{ t('stack.title.post') }}
       </h2>
     </div>
-
     <div v-reveal.children="{ y: 60 }" class="grid gap-5 md:grid-cols-3">
       <div v-for="pillar in pillars" :key="pillar.id">
         <article
