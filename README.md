@@ -1,4 +1,4 @@
-## 1. Personal Developer Portfolio & Project Showcase
+## Personal Developer Portfolio & Project Showcase
 
 **App:** Developer Portfolio  
 **Tech stack:** Vue 3, Vite, Tailwind CSS, GSAP, Lenis, VueUse, Lucide icons
